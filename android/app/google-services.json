@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1089311751446",
+    "project_id": "fapp-1352b",
+    "storage_bucket": "fapp-1352b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089311751446:android:5bed114c042d0e0b792437",
+        "android_client_info": {
+          "package_name": "com.example.homeff"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpLzJLtLJ1R4yiedGRgz3ibLXD5uD6d1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
